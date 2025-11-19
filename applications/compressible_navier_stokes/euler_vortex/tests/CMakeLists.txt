@@ -1,0 +1,3 @@
+SET(TEST_LIBRARIES exadg)
+SET(TEST_TARGET compressible_euler_vortex)
+EXADG_PICKUP_TESTS(compressible_euler_vortex)

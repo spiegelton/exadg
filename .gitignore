@@ -1,0 +1,6 @@
+.project
+.cproject
+*~
+*cbp
+.directory
+build/
