@@ -1,0 +1,3 @@
+SET(TEST_LIBRARIES exadg)
+SET(TEST_TARGET incompressible_couette)
+EXADG_PICKUP_TESTS(incompressible_couette)
